@@ -3,7 +3,7 @@
 # Requirements:
 * Compatible Blender version from 3.6.x to 4.2.x
     * Any versions outside this range may cause issues
-    * If Blender is updated beyond compatibility of this add-on, [old versions of Blender can be obtained officially here](https://www.blender.org/download/previous-versions/)
+    * If Blender is updated beyond compatibility of this add-on, [these versions of Blender can be obtained officially here](https://www.blender.org/download/previous-versions/)
 
 # Installation
 * Download the [latest release from the releases page](https://github.com/WistfulHopes/FrontiersAnimDecompress/releases/latest)
