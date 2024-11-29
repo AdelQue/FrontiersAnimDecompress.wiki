@@ -1,11 +1,13 @@
 # Work in progress!
 
-# Requirements:
+# Requirements
 * Compatible Blender version from 3.6.x to 4.2.x
     * Any versions outside this range may cause issues
     * If Blender is updated beyond compatibility of this add-on, [these versions of Blender can be obtained officially here](https://www.blender.org/download/previous-versions/)
+* [HedgeLib](https://github.com/Radfordhound/HedgeLib) for HedgeArcPack.exe to extract .pac files
+* [libgens-sonicglvl](https://github.com/DarioSamo/libgens-sonicglvl) for modelfbx.exe to convert .model files to .fbx files for import
 
-# Installation
+# Add-on Installation
 * Download the [latest release from the releases page](https://github.com/WistfulHopes/FrontiersAnimDecompress/releases/latest)
 * In Blender, navigate to Edit > Preferences
 * Navigate to the "Add-ons" tab
