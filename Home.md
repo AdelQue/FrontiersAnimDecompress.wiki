@@ -4,7 +4,7 @@
 * Compatible Blender version from 3.6.x to 4.2.x
     * Any versions outside this range may cause issues
     * If Blender is updated beyond compatibility of this add-on, [these versions of Blender can be obtained officially here](https://www.blender.org/download/previous-versions/)
-* [HedgeLib](https://github.com/Radfordhound/HedgeLib) for HedgeArcPack.exe to extract .pac files
+* [HedgeArcPack.exe](https://github.com/Radfordhound/HedgeLib/releases/tag/v0.1-miller) to extract .pac files
 * [libgens-sonicglvl](https://github.com/DarioSamo/libgens-sonicglvl) for modelfbx.exe to convert .model files to .fbx files for import
 
 # Add-on Installation
